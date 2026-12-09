@@ -33,6 +33,18 @@ The simulation provided practical exposure to data analysis, telemetry data inte
 - Business Insights
 
 ## Project Screenshots
+
+### 1. Final Telemetry Dashboard
+![Final Telemetry Dashboard](Screenshots/tableau_screenshot_01.png)
+
+### 2. Tableau Dashboard Development
+![Tableau Dashboard Development](Screenshots/tableau_screenshot_02.jpeg)
+
+### 3. Downtime Analysis by Factory
+![Downtime by Factory](Screenshots/tableau_screenshot_03.png)
+
+### 4. Downtime Analysis by Device Type
+![Downtime by Device Type](Screenshots/tableau_screenshot_04.png)
 Screenshots of the completed analysis and Tableau dashboards will be included in this repository.
 
 ## Learning Outcomes
